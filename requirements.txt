@@ -1,0 +1,6 @@
+langchain-community
+langchain
+langchain-google-genai  # Para conectar com o Gemini
+streamlit               # Para a interface web
+SQLAlchemy              # Para o LangChain falar com o banco SQL
+python-dotenv           # Para carregar sua API key
